@@ -44,4 +44,6 @@ env/
 *.env
 .env
 .modal*
+ESC-50/
+models/
 brca1_analysis_plot.png

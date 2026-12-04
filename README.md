@@ -30,64 +30,43 @@ Hi 🤙 In this video, you'll learn to train and deploy an audio classification 
 
 ## Setup
 
-Follow these steps to install and set up the project.
+Follow these steps to install and set up the project locally.
 
-### Clone the Repository
+### Dataset (ESC-50)
 
-```bash
-git clone https://github.com/Andreaswt/audio-cnn.git
-```
-
-### Install Python
-
-Download and install Python if not already installed. Use the link below for guidance on installation:
-[Python Download](https://www.python.org/downloads/)
-
-Create a virtual environment with **Python 3.12**.
-
-### Backend
-
-Navigate to folder:
+Clone the [ESC-50 dataset](https://github.com/karolpiczak/ESC-50) into `ESC-50/` inside the project root:
 
 ```bash
-cd audio-cnn
+git clone https://github.com/karolpiczak/ESC-50.git ESC-50
 ```
 
-Install dependencies:
+### Backend (Python + FastAPI)
 
-```bash
-pip install -r requirements.txt
+Create a virtual environment and install dependencies:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Modal setup:
+Train the model locally (or use `train_colab.ipynb` on Google Colab's free T4 GPU and place the downloaded `best_model.pth` into `models/best_model.pth`):
 
-```bash
-modal setup
+```powershell
+.\.venv\Scripts\python.exe train.py
 ```
 
-Run on Modal:
+Run the local FastAPI inference server (`http://127.0.0.1:8000`):
 
-```bash
-modal run main.py
+```powershell
+.\.venv\Scripts\python.exe main.py
 ```
 
-Deploy backend:
+### Frontend (Next.js)
 
-```bash
-modal deploy main.py
-```
-
-### Frontend
-
-Install dependencies:
+Install dependencies and run the dashboard (`http://localhost:3000`):
 
 ```bash
 cd audio-cnn-visualisation
-npm i
-```
-
-Run:
-
-```bash
+npm install
 npm run dev
 ```

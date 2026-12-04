@@ -5,6 +5,8 @@ tqdm
 numpy
 tensorboard
 fastapi
+uvicorn
 librosa
 pydantic
 soundfile
+requests

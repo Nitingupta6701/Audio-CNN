@@ -142,7 +142,7 @@ export default function HomePage() {
           ),
         );
 
-        const response = await fetch("inference_url_here", {
+        const response = await fetch("http://127.0.0.1:8000/inference", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ audio_data: base64String }),
