@@ -18,6 +18,10 @@ Audio CNN is a deep learning environmental sound classification project built wi
 - 🌊 Real-time audio waveform and Mel Spectrogram visualization
 - ⚙️ Optimized training with AdamW, label smoothing, OneCycleLR, and TensorBoard logging
 
+## Demo
+
+![Audio CNN Dashboard Demo](demo.png)
+
 ## Setup
 
 Follow these steps to install and set up the project locally.
